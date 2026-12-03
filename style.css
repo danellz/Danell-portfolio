@@ -49,7 +49,7 @@ nav {
 
     gap: 12px;
 
-    font-size: 12px;
+    font-size: 14px;
 }
 
 
@@ -247,9 +247,9 @@ footer {
 /* BLOG - TIGHT PHOTO LAYOUT */
 
 .photo-feed {
-    width: 70% !important;
+    width: 50% !important;
     display: block !important;
-    column-count: 3;
+    column-count: 2;
     column-gap: 15px;
 }
 
@@ -272,9 +272,9 @@ footer {
 }
 
 .photo-feed {
-    width: 70%;
+    width: 50%;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px 15px;
 }
 
@@ -395,6 +395,9 @@ footer {
     font-size: 14px;
     line-height: 1.7;
     max-width: 540px;
+}
+.about-text p:first-of-type {
+    margin-top: 0;
 }
 
 .about-image {
@@ -609,7 +612,7 @@ footer {
     display: flex;
     flex-direction: column;
     max-width: 700px;
-    margin-top: 60px;
+    margin-top: 0px;
     gap: 28px;
 }
 
@@ -627,7 +630,7 @@ footer {
     padding-left: 230px;
 }
 .journal-page {
-    padding-top: 30px;
+    padding-top: 95px;
 }
 .research-page {
     padding-top: 20px;
@@ -719,10 +722,14 @@ footer {
         padding-bottom: 80px;
     }
 
-    img {
-        max-width: 100%;
-        height: auto;
-    }
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.photo-feed {
+    transform: translateX(150px);
+}
 /* Research page — mobile layout */
 .research-list {
     display: flex;
@@ -752,4 +759,418 @@ footer {
     font-size: 12px;
     margin: 0;
 }
+}
+
+/* Homepage */
+.home-page {
+    padding: 40px 60px 80px 230px;
+}
+
+.home-hero img {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 0 400px;
+}
+
+/* Homepage */
+
+.home-page {
+    padding: 40px 60px 80px 230px;
+}
+
+.home-hero img {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 0 400px;
+}
+.zine-gif {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.zine-gif img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* CONSISTENT PAGE STARTING POSITION */
+
+.page
+.project-page,
+.journal-page,
+.research-page,
+.practice-page {
+    padding-top: 30px !important;
+}
+.about-page {
+    padding-top: 90px !important;
+}
+.project-page h2 {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+/* BERRY MOODY — PROJECT SECTIONS */
+
+.project-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin: 100px auto;
+    max-width: 1100px;
+}
+
+.project-section-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-section-text {
+    max-width: 460px;
+}
+
+.section-number {
+    display: block;
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 24px;
+}
+
+.project-section-text h2 {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 0 0 24px;
+}
+
+.project-section-text p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+/* MOBILE */
+@media screen and (max-width: 600px) {
+    .project-section {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin: 60px auto;
+    }
+
+    .project-section-text h2 {
+        font-size: 26px;
+    }
+}
+
+/* BERRY MOODY — BRAND DEVELOPMENT */
+
+.brand-development {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: start;
+    max-width: 1100px;
+margin: 25px auto 0;
+}
+
+.brand-development-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.brand-development-image figcaption {
+    font-size: 11px;
+    color: #777;
+    margin-top: 12px;
+}
+
+.brand-development-content {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.section-number {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.audience-section h2 {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.audience-section p,
+.personality-item p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.personality-section {
+    border-top: 1px solid #ccc;
+    padding-top: 30px;
+}
+
+.personality-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 35px;
+}
+
+.personality-item h3 {
+    font-size: 21px;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.personality-item p {
+    font-size: 13px;
+}
+
+/* MOBILE LAYOUT */
+
+@media screen and (max-width: 600px) {
+    .brand-development {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin: 60px auto;
+    }
+
+    .brand-development-content {
+        gap: 35px;
+    }
+
+    .personality-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 20px;
+    }
+
+    .audience-section h2 {
+        font-size: 26px;
+    }
+
+    .personality-item h3 {
+        font-size: 19px;
+    }
+}
+
+/* BERRY MOODY — LOGO EXPLORATION */
+
+.logo-exploration {
+    max-width: 1100px;
+    margin: 35px auto 25px;
+}
+
+.logo-exploration-header {
+    max-width: 900px;
+    margin-bottom: 35px;
+}
+
+.logo-exploration-header h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin: 0 0 15px;
+}
+
+.logo-exploration-header p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.logo-exploration-image {
+    margin: 0;
+    width: 100%;
+}
+
+.logo-exploration-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.logo-exploration-image figcaption {
+    font-size: 11px;
+    color: #777;
+    margin-top: 12px;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+    .logo-exploration {
+        margin: 70px auto;
+    }
+
+    .logo-exploration-header h2 {
+        font-size: 26px;
+    }
+}
+/* BERRY MOODY — PACKAGING */
+
+.packaging-section {
+    max-width: 1100px;
+    margin: 30px auto 120px;
+}
+
+.packaging-header {
+    max-width: 850px;
+    margin-bottom: 45px;
+}
+
+.packaging-header h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.packaging-header p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.packaging-section figure {
+    margin: 0 0 65px;
+}
+
+.packaging-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.packaging-section figcaption {
+    font-size: 11px;
+    color: #777;
+    margin-top: 12px;
+}
+/* PEACE POSTER — INTRODUCTION */
+
+.peace-intro-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 55px;
+    align-items: start;
+    max-width: 1100px;
+    margin: 35px auto 20px;
+}
+.peace-intro-image {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.peace-intro-text {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.peace-intro-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.peace-intro-image {
+    margin: 0;
+    width: 100%;
+}
+
+.peace-intro-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.peace-intro-image figcaption {
+    font-size: 11px;
+    color: #777;
+    margin-top: 12px;
+}
+
+/* MOBILE */
+@media screen and (max-width: 600px) {
+    .peace-intro-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin: 30px auto 50px;
+    }
+        /* Mobile navigation */
+    .menu-toggle {
+        display: block;
+    }
+
+    #site-nav {
+        display: none;
+    }
+
+    #site-nav.is-open {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+.peace-intro-text p {
+    font-size: 15px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+/* PEACE POSTER — PROCESS HEADER */
+
+.poster-variations-header {
+    max-width: 1100px;
+    margin: 35px auto 30px;
+}
+
+.poster-variations-header h2 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.poster-variations-header p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+@media screen and (max-width: 600px) {
+body:not(.home) nav {
+    display: none;
+}
+/* About page — mobile layout */
+    .about-intro {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        margin: 0;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
 }
