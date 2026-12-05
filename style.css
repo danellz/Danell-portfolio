@@ -213,6 +213,7 @@ footer {
     grid-template-columns: repeat(2, 1fr);
     column-gap: 20px;
     row-gap: 45px;
+    align-items: start;
 }
 
 .photo-post {
@@ -246,21 +247,6 @@ footer {
 }
 /* BLOG - TIGHT PHOTO LAYOUT */
 
-.photo-feed {
-    width: 50% !important;
-    display: block !important;
-    column-count: 2;
-    column-gap: 15px;
-}
-
-.photo-post {
-    width: 100% !important;
-    display: block !important;
-    margin: 0 0 30px 0 !important;
-    break-inside: avoid;
-    -webkit-column-break-inside: avoid;
-}
-
 .photo-post img {
     width: 100% !important;
     height: auto !important;
@@ -272,15 +258,19 @@ footer {
 }
 
 .photo-feed {
-    width: 50%;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px 15px;
+    width: 85%;
+    display: block;
+    column-count: 3;
+    column-gap: 15px;
 }
 
 .photo-post {
     width: 100%;
-    margin: 0 !important;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 0 10px !important;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
 }
 
 .photo-post img {
@@ -353,9 +343,7 @@ footer {
 .photo-post[href="midol-life.html"] .photo-info {
     margin-bottom: 10px;
 }
-.photo-post[href="myresearchmypassion.html"] .photo-info {
-    margin-bottom: 10px;
-}
+
 /* =========================
    ABOUT
    ========================= */
@@ -1717,3 +1705,8 @@ margin: 0 auto 80px;
     max-width: 650px;
 }
 
+.crush23-logo {
+    width: 530px;
+    height: auto;
+    display: block;
+}
