@@ -350,7 +350,12 @@ footer {
     font-size: 11px;
     color: #777;
 }
-
+.photo-post[href="midol-life.html"] .photo-info {
+    margin-bottom: 10px;
+}
+.photo-post[href="myresearchmypassion.html"] .photo-info {
+    margin-bottom: 10px;
+}
 /* =========================
    ABOUT
    ========================= */
@@ -639,7 +644,7 @@ margin: 0 0 40px 0 !important;
 .journal-entries {
     display: flex;
     flex-direction: column;
-    max-width: 700px;
+    max-width: 500px;
     margin-top: 0px;
     gap: 28px;
 }
@@ -1503,6 +1508,16 @@ body:not(.home) nav {
 .pmdd-page > section.project-section:nth-of-type(2) {
     margin-top: 15px;
 }
+.pmdd-page .project-image-small {
+    width: 55%;
+    max-width: 520px;
+}
+
+.pmdd-page .project-image-small img {
+    width: 100%;
+    height: auto;
+}
+
 /* B-SURE RESEARCH OVERVIEW */
 
 .bsure-overview {
@@ -1672,9 +1687,9 @@ margin: 0 auto 80px;
 .journal-entries {
     display: flex;
     flex-direction: column;
-    gap: 65px;
-    max-width: 700px;
-    margin: 20px auto 100px;
+    gap: 35px;
+    max-width: 500px;
+    margin: 20px 0 100px;
 }
 
 .journal-entry {
@@ -1701,3 +1716,4 @@ margin: 0 auto 80px;
     margin-top: 15px;
     max-width: 650px;
 }
+
