@@ -1810,3 +1810,26 @@ margin: 0 auto 80px;
     }
 
 }
+
+/* B-SURE — MOBILE LAYOUT FIX */
+@media screen and (max-width: 600px) {
+    .project-page .bsure-overview {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 18px;
+    }
+
+    .project-page .bsure-overview-text {
+        width: 100%;
+    }
+
+    .project-page .bsure-overview-image {
+        width: 100%;
+    }
+
+    .project-page .bsure-overview-image img {
+        width: 100%;
+        height: auto;
+    }
+}
