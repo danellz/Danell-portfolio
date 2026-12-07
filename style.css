@@ -660,7 +660,20 @@ margin: 0 0 40px 0 !important;
 .practice-page {
     padding-top: 80px;
 }
+/* JOURNAL – MOBILE */
+@media screen and (max-width: 600px) {
+    .journal-page {
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 40px;
+    }
 
+    .journal-entries {
+        width: 100%;
+        max-width: none;
+        gap: 35px;
+    }
+}
 /* CV PAGE */
 
 .cv-page {
@@ -732,6 +745,45 @@ margin: 0 0 40px 0 !important;
 
 /* Mobile layout */
 @media screen and (max-width: 600px) {
+    header {
+    display: none;
+}
+/* MOBILE HOMEPAGE HEADER */
+header {
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 35px 20px 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+body.home header {
+    display: block;
+    position: static;
+    width: auto;
+}
+
+body.home .logo {
+    display: block;
+    width: auto;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+body.home nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
 .bsure-closing {
     margin: 55px 20px;
 }
@@ -756,8 +808,14 @@ img {
 }
 
 .photo-feed {
-    transform: translateX(150px);
+    transform: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 30px;
+    margin: 0;
 }
+
 /* Research page — mobile layout */
 .research-list {
     display: flex;
@@ -772,7 +830,34 @@ img {
     gap: 6px;
     width: 100%;
 }
+/* B-SURE — MOBILE RESEARCH EXPERIENCE */
 
+.bsure-overview {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin: 45px 20px;
+}
+
+.bsure-overview h2 {
+    margin: 0;
+}
+
+.bsure-overview-text {
+    width: 100%;
+    min-width: 0;
+}
+
+.bsure-overview-image {
+    width: 100%;
+    margin: 0;
+}
+
+.bsure-overview-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 .research-item > span {
     font-size: 12px;
 }
@@ -1439,7 +1524,7 @@ body:not(.home) nav {
     .step-height-page .project-section {
         grid-template-columns: 1fr;
         gap: 18px;
-        margin: 45px 20px;
+        margin: 45px 20px 45px 0;
     }
 
     .step-height-page .project-section-text {
@@ -1709,4 +1794,19 @@ margin: 0 auto 80px;
     width: 530px;
     height: auto;
     display: block;
+}
+
+/* HOMEPAGE — MOBILE */
+@media screen and (max-width: 600px) {
+
+    .home-page {
+        padding: 40px 20px 80px;
+    }
+
+    .home-hero img {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
 }
