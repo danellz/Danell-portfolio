@@ -26,29 +26,33 @@ a {
 
 header {
     position: fixed;
-
-    left: 35px;
     top: 35px;
+    left: 35px;
+    right: 35px;
+    width: auto;
 
-    width: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 1000;
 }
 
 
 .logo {
     display: block;
-    width: 300px;
+    width: auto;
     font-size: 16px;
     line-height: 1.1;
-    margin-bottom: 45px;
+    margin-bottom: 0;
     color: #E4007C;
 }
 
 nav {
     display: flex;
-    flex-direction: column;
-
-    gap: 12px;
-
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
     font-size: 14px;
 }
 
@@ -208,7 +212,7 @@ footer {
 /* BLOG PHOTO GRID */
 
 .photo-feed {
-    width: 75%;
+    width: 50%;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     column-gap: 20px;
@@ -2000,4 +2004,461 @@ margin: 0 auto 80px;
         margin: 0 auto 45px;
     }
 
+}
+
+/* HOMEPAGE — ROTATING WORK */
+
+.visual-archive {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    margin-left: 400px;
+}
+
+.archive-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+}
+
+.archive-image.active {
+    opacity: 1;
+}
+/* HOMEPAGE — ROTATING IMAGE SIZE & POSITION */
+
+.home-hero .visual-archive {
+    width: 500px;
+    height: 600px;
+    margin-left: 250px;
+}
+
+.home-hero .archive-image {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: contain;
+}
+
+@media screen and (max-width: 600px) {
+    .home-hero .visual-archive {
+        width: 100%;
+        max-width: 350px;
+        height: 450px;
+        margin: 30px auto 0;
+    }
+}
+
+nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* PROJECTS — EDITORIAL LAYOUT */
+
+.photo-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    width: 100%;
+}
+
+.photo-post {
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    gap: 18px;
+    align-items: start;
+    width: 100%;
+    text-decoration: none;
+}
+
+.photo-post img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.photo-info {
+    padding-top: 8px;
+}
+
+.photo-info span {
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 700px) {
+    .photo-post {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .photo-feed {
+        gap: 40px;
+    }
+}
+
+
+/* PROJECT INFORMATION */
+
+.photo-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 8px;
+    gap: 8px;
+}
+
+.project-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #222;
+}
+
+.project-category {
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 0.02em;
+}
+
+.photo-info p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+    max-width: 320px;
+}
+
+
+/* ABOUT — CONTACT */
+
+.about-contact {
+    max-width: 850px;
+    margin: 100px auto 60px;
+    padding-top: 24px;
+    border-top: 1px solid #dedede;
+}
+
+.about-contact h2 {
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.about-contact p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.about-contact a {
+    font-size: 13px;
+    color: #222;
+    text-decoration: none;
+}
+
+.about-contact a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.about-contact .contact-links {
+    margin-top: 22px;
+}
+
+.about-email {
+    margin-top: 32px !important;
+}
+
+.about-email a {
+    color: #f22583;
+    text-decoration: none;
+}
+
+.about-email a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* PROJECTS PAGE SPACING */
+
+.practice-page {
+    margin-top: 90px;
+}
+/* PROJECTS PAGE POSITION */
+
+.page.practice-page {
+    padding-left: 35px;
+    padding-right: 60px;
+}
+/* PROJECT IMAGE SIZE */
+
+.practice-page .photo-post img {
+    width: 50%;
+    height: auto;
+    display: block;
+}
+/* Adjust project thumbnail size */
+
+.practice-page .photo-post img {
+    width: 60%;
+    height: auto;
+}
+
+/* Force smaller project images */
+
+.photo-feed .photo-post img {
+    width: 90% !important;
+    max-width: 90% !important;
+    height: auto !important;
+    display: block;
+}
+
+
+/* EDITORIAL PROJECT PAGE LAYOUT */
+
+.editorial-project-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    column-gap: 60px;
+    align-items: start;
+
+    padding-top: 85px !important;
+
+    margin-left: -195px;
+    width: calc(100% + 195px);
+}
+
+/* LEFT PROJECT DETAILS */
+
+.project-sidebar {
+    position: static;
+    align-self: start;
+    margin-top: 0;
+}
+
+.project-sidebar h1 {
+    font-size: 22px;
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 0 0 24px;
+}
+
+.project-meta {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.project-meta p {
+    margin-bottom: 22px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* RIGHT PROJECT CONTENT */
+
+.project-content {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.project-introduction {
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 35px;
+}
+
+.project-introduction p {
+    margin-bottom: 18px;
+}
+
+/* PROJECT IMAGES */
+
+.project-content figure {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.project-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-content figcaption {
+    font-size: 11px;
+    color: #777;
+    margin-top: 8px;
+}
+
+/* PROJECT SECTIONS */
+
+.project-content h2 {
+    font-size: 23px;
+    font-weight: 500;
+    margin: 65px 0 20px;
+}
+
+.project-content section p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 700px) {
+
+    .editorial-project-layout {
+        display: block;
+        padding: 120px 20px 50px;
+    }
+
+    .project-sidebar {
+        position: static;
+        margin-bottom: 35px;
+    }
+
+    .project-sidebar h1 {
+        font-size: 25px;
+    }
+
+}
+/* Move the entire project layout down */
+
+.editorial-project-layout {
+    padding-top: 85px !important;
+}
+
+/* ABOUT PAGE — LEFT ALIGNMENT */
+
+@media screen and (min-width: 701px) {
+    .page.about-page {
+        padding-left: 35px;
+    }
+
+    .about-page .about-intro,
+    .about-page .about-text {
+        margin-left: 0;
+    }
+}
+/* ABOUT PAGE — TEXT + IMAGE */
+
+.about-page .about-intro {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 70px;
+    align-items: start;
+    max-width: 1100px;
+}
+
+.about-page .about-text {
+    width: 100%;
+    max-width: 550px;
+}
+
+.about-page .about-image {
+    width: 90%;
+}
+
+.about-page .about-image img {
+    display: block;
+    width: 90%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 700px) {
+    .about-page .about-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-page .about-image {
+        max-width: 100%;
+    }
+}
+
+
+/* UNDER CONSTRUCTION PAGE */
+
+.coming-soon {
+    margin: 0;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.construction-page {
+    min-height: 100vh;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.construction-logo {
+    color: #E4007C;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.construction-message {
+    max-width: 650px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.construction-label {
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.construction-message h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    line-height: 0.98;
+    font-weight: 400;
+    letter-spacing: -4px;
+    margin-bottom: 30px;
+}
+
+.construction-message > p {
+    max-width: 400px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.construction-signoff {
+    color: #E4007C;
+    margin-top: 30px;
+}
+
+.construction-page footer {
+    font-size: 11px;
+    color: #777;
+}
+
+@media screen and (max-width: 600px) {
+    .construction-page {
+        padding: 25px;
+    }
+
+    .construction-message h1 {
+        letter-spacing: -2px;
+    }
 }
