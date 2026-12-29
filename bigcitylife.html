@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big City Life - Danell Zepeda</title>
+    <link rel="icon" type="image/png" href="images/danell-logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        danell zepeda<br>
+        b. 1999<br>
+        san diego researcher & designer
+    </a>
+
+    <nav>
+        <a href="practice.html">projects</a>
+        <a href="research.html">research</a>
+        <a href="journal.html">journal</a>
+        <a href="about.html">about</a>
+        <a href="assets/danell-zepeda-cv.pdf" download>cv</a>
+    </nav>
+</header>
+
+<main class="page project-page editorial-project-layout">
+
+<!-- LEFT COLUMN: PROJECT INFORMATION -->
+
+<aside class="project-sidebar">
+
+    <h1><em>Big city life</em> by Smerz</h1>
+
+    <div class="project-meta">
+
+        <p>
+            <strong>Category</strong><br>
+            Album Research & Visual Direction
+        </p>
+
+        <p>
+            <strong>Year</strong><br>
+            2026
+        </p>
+
+        <p>
+            <strong>Role</strong><br>
+            Research, Concept Development, Art Direction, Design
+        </p>
+
+        <p>
+            <strong>Medium</strong><br>
+            Graphic Design, Typography, Digital Composition
+        </p>
+
+    </div>
+
+    <a href="practice.html" class="back-link">
+        ← back to projects
+    </a>
+
+</aside>
+
+
+    <!-- RIGHT COLUMN: PROJECT CONTENT -->
+    <div class="project-content">
+
+<!-- HERO IMAGE -->
+
+<figure class="project-image-small berry-hero">
+    <img
+        src="images/bigcitylifemockup.png"
+        alt="Berry Moody ice cream packaging mockups"
+    >
+    <figcaption>
+        Big city life · Album Redesign · 2026
+    </figcaption>
+</figure>
+
+
+        <!-- INTRODUCTION -->
+        <section class="project-introduction">
+
+            <h2>About the Project</h2>
+
+            <p>
+                This project began with an exploration of album artwork and the relationship between music and visual identity. I chose <em>Big City Life</em> by Smerz, an album that stood out to me for its understated sound and unconventional approach to pop music.
+            </p>
+
+            <p>
+                I wanted to translate the atmosphere of the album into a visual direction, exploring how typography, imagery, and composition could communicate its character beyond the music itself.
+            </p>
+
+        </section>
+
+
+        <!-- 01 -->
+        <section class="project-section">
+
+            <span class="section-number">01 /</span>
+            <h2>Finding the Visual Direction</h2>
+
+            <p>
+                I knew early on that I wanted to incorporate a high heel into the artwork. I started imagining a girl walking through the city, dressed up, wearing her favorite heels, with a purse full of makeup, wired headphones, and loose cash. I was drawn to the femininity, confidence, and chicness associated with that image, but also the idea of romanticizing the everyday rituals of getting ready and going out.
+            </p>
+
+            <p>
+                The high heel became a symbol of that world. To me, it represented more than fashion; it suggested nightlife, self-expression, and the feeling of stepping into a version of yourself that feels a little more confident.
+            </p>
+
+        </section>
+
+
+        <!-- 02 -->
+        <section class="project-section">
+
+            <span class="section-number">02 /</span>
+            <h2>Drawing & Composition</h2>
+
+            <p>
+                I wanted the artwork to feel hand-drawn, so I kept the illustration loose and allowed the small imperfections to remain. I wasn't interested in making every line perfectly clean or polished. The unevenness gave the drawing personality and made it feel more personal.
+            </p>
+
+            <p>
+                I paired the illustration with a restrained layout and typography, allowing the drawing to take the lead. I liked the contrast between the simplicity of the composition and the expressive quality of the linework. I wanted the final artwork to feel chic without becoming overly polished.
+            </p>
+
+        </section>
+
+
+<!-- FINAL ALBUM ARTWORK -->
+<section class="project-section">
+
+    <span class="section-number">03 /</span>
+    <h2>The Final Artwork</h2>
+
+    <p>
+        Bringing the concept together as a physical album package,
+        I wanted the artwork to feel connected across the cover,
+        record, and interior design.
+    </p>
+
+    <div class="album-artwork-gallery">
+
+        <figure>
+            <img
+                src="images/smerz-bcl4.png"
+                alt="Big City Life front cover and vinyl mockup"
+                class="lightbox-image">
+        </figure>
+
+        <figure>
+            <img
+                src="images/smerz-bcl3.png"
+                alt="Big City Life back cover and vinyl mockup"
+                class="lightbox-image">
+        </figure>
+
+    </div>
+
+</section>
+
+
+    </div>
+
+</main>
+
+
+<!-- IMAGE LIGHTBOX -->
+<div class="image-lightbox" id="imageLightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightboxImage" alt="">
+</div>
+
+<script>
+    const lightbox = document.getElementById("imageLightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    const closeButton = document.querySelector(".lightbox-close");
+
+    document.querySelectorAll(".lightbox-image").forEach(image => {
+        image.addEventListener("click", () => {
+            lightbox.style.display = "flex";
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+        });
+    });
+
+    closeButton.addEventListener("click", () => {
+        lightbox.style.display = "none";
+    });
+
+    lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) {
+            lightbox.style.display = "none";
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            lightbox.style.display = "none";
+        }
+    });
+</script>
+
+</main>
+
+<footer class="site-footer">
+    <p>contact</p>
+    <a href="mailto:danellzepeda8@gmail.com">danellzepeda8@gmail.com</a>
+</footer>
+</body>
+</html>

@@ -5,17 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Berry Moody — Danell Zepeda</title>
-    <link rel="icon" type="image/png" href="images/hearticon.png">
+    <link rel="icon" type="image/png" href="images/danell-logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <a href="index.html" class="logo">
-            danell zepeda<br>
-
-        </a>
+<header>
+    <a href="index.html" class="logo">
+        danell zepeda<br>
+        b. 1999<br>
+        san diego researcher & designer
+    </a>
 
         <nav>
             <a href="practice.html">projects</a>
@@ -28,9 +29,85 @@
         </nav>
     </header>
 
-<main class="project-page">
+<main class="page project-page editorial-project-layout">
 
-        <h1>Berry Moody Ice Cream Packaging</h1>
+<!-- LEFT SIDEBAR -->
+<aside class="project-sidebar">
+
+    <h1>Berry Moody</h1>
+
+    <div class="project-meta">
+
+        <p>
+            <strong>Category</strong><br>
+            Brand Identity & Packaging
+        </p>
+
+        <p>
+            <strong>Year</strong><br>
+            2026
+        </p>
+
+        <p>
+            <strong>Role</strong><br>
+            Concept, Research, Art Direction, Packaging Design
+        </p>
+
+        <p>
+            <strong>Medium</strong><br>
+            Brand Identity, Packaging, Digital Mockups
+        </p>
+
+    </div>
+
+    <a href="practice.html" class="back-link">
+        ← back to projects
+    </a>
+
+</aside>
+
+    <!-- RIGHT CONTENT -->
+    <div class="project-content">
+<!-- HERO IMAGE -->
+
+<figure class="project-image-small berry-hero">
+    <img
+        src="images/berrymoodymockupv2.png"
+        alt="Berry Moody ice cream packaging mockups"
+    >
+    <figcaption>
+        Berry Moody · Brand Identity & Packaging · 2026
+    </figcaption>
+</figure>
+        <section class="project-introduction">
+
+<div class="section-heading">
+    <span class="section-number">01 /</span>
+    <h2>The Idea Behind Berry Moody</h2>
+</div>
+
+            <p>
+                Berry Moody began as an ice cream packaging design
+                assignment centered around understanding the consumer
+                and developing a brand with a distinct personality.
+            </p>
+
+            <p>
+                When I started brainstorming, I naturally gravitated
+                toward women's health and the menstrual cycle. I wanted
+                to explore how a familiar comfort food could become a
+                playful way to talk about mood, cravings, and the
+                different experiences of the cycle.
+            </p>
+
+            <p>
+                I developed Berry Moody as an expressive, indulgent,
+                and comforting ice cream brand built around the idea
+                that there's a flavor for every mood and a little
+                comfort for every phase.
+            </p>
+
+        </section>
 
 
 
@@ -51,7 +128,10 @@
     <div class="brand-development-content">
 
         <div class="audience-section">
-            <h2>Who is Berry Moody for?</h2>
+            <div class="section-heading">
+    <span class="section-number">02 /</span>
+              <h2>Who is Berry Moody for?</h2>
+</div>
             <p>
                 Young adults, particularly women and people who
                 menstruate, who enjoy playful food brands,
@@ -102,9 +182,9 @@
         </div>
                    <div class="tagline-section">
 <h2>
-    Ice cream for every mood.
+   <strong> Ice cream for every mood.
     <br>
-    Comfort for every phase.
+    Comfort for every phase.</strong>
 </h2>
                  </div>
     </div>
@@ -114,7 +194,10 @@
 <section class="logo-exploration">
 
     <div class="logo-exploration-header">
-        <h2>Finding the Berry Moody Identity</h2>
+<div class="section-heading">
+    <span class="section-number">03 /</span>
+    <h2>Finding the Berry Moody Identity</h2>
+</div>
         <p>
             Exploring typography, lettering, and graphic treatments
             to develop a visual identity that feels playful,
@@ -136,29 +219,76 @@
 <section class="packaging-section">
 
     <div class="packaging-header">
-        <h2>The Packaging System</h2>
+<div class="section-heading">
+    <span class="section-number">04 /</span>
+    <h2>The Packaging System</h2>
+</div>
         <p>
             Bringing the Berry Moody identity to life through a playful
             packaging system inspired by flavor, mood, and the menstrual cycle.
         </p>
     </div>
 
-    <figure class="packaging-cartons">
-        <img src="images/berrymoody-cartons.png"
-             alt="Berry Moody ice cream packaging designs for three flavors">
-        <figcaption>Three-flavor packaging system · 2026</figcaption>
-    </figure>
+<figure class="packaging-cartons">
+    <img
+        src="images/berrymoody-cartons.png"
+        alt="Berry Moody ice cream packaging designs for three flavors"
+        class="lightbox-image">
+</figure>
 
-    <figure class="packaging-wayfinding">
-        <img src="images/berrymoody-wayfinding.png"
-             alt="Berry Moody color system and menstrual cycle chart">
-        <figcaption>Color system and cycle chart · 2026</figcaption>
-    </figure>
+<figure class="packaging-wayfinding">
+    <img
+        src="images/berrymoody-wayfinding.png"
+        alt="Berry Moody color system and menstrual cycle chart"
+        class="lightbox-image">
+</figure>
 
-    <figure class="packaging-mockups">
-        <img src="images/berrymoody-mockups.png"
-             alt="Berry Moody ice cream packaging rendered as product mockups">
-        <figcaption>Final packaging mockups · 2026</figcaption>
-    </figure>
+<figure class="packaging-mockups">
+    <img
+        src="images/mockup-berrymoody.png"
+        alt="Berry Moody ice cream packaging product mockups"
+        class="lightbox-image">
+</figure>
 
+<div class="image-lightbox" id="imageLightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightboxImage" alt="">
+</div>
+<script>
+    const lightbox = document.getElementById("imageLightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    const closeButton = document.querySelector(".lightbox-close");
+
+    document.querySelectorAll(".lightbox-image").forEach(image => {
+        image.addEventListener("click", () => {
+            lightbox.style.display = "flex";
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+        });
+    });
+
+    closeButton.addEventListener("click", () => {
+        lightbox.style.display = "none";
+    });
+
+    lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) {
+            lightbox.style.display = "none";
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            lightbox.style.display = "none";
+        }
+    });
+</script>
+</section>
+
+</main> 
+<footer class="site-footer">
+    <p>contact</p>
+    <a href="mailto:danellzepeda8@gmail.com">danellzepeda8@gmail.com</a>
+</footer>
+</body>
 </section>
