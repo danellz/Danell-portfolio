@@ -3294,3 +3294,9 @@ main {
     margin-bottom: 0px;
     margin-top: 0;
 }
+
+/* Match intro text to project body text */
+.editorial-project-layout .project-content .project-introduction p {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
